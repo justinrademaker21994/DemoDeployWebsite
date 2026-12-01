@@ -1,1 +1,56 @@
-Welkom!
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Inloggen</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <section id="loading" class="card" aria-live="polite">
+        <p>Even laden...</p>
+      </section>
+
+      <section id="auth-card" class="card" hidden>
+        <p class="eyebrow">Welkom</p>
+        <h1 id="form-heading">Log in op je account</h1>
+        <p class="intro">Log in om verder te gaan.</p>
+
+        <form id="auth-form">
+          <label id="name-label" for="name" hidden>Naam</label>
+          <input id="name" name="name" type="text" autocomplete="name"
+            maxlength="80" placeholder="Je naam" hidden>
+
+          <label for="email">E-mailadres</label>
+          <input id="email" name="email" type="email" autocomplete="email"
+            maxlength="254" placeholder="jij@voorbeeld.nl" required>
+
+          <label for="password">Wachtwoord</label>
+          <input id="password" name="password" type="password"
+            autocomplete="current-password" minlength="8" maxlength="72"
+            placeholder="Minimaal 8 tekens" required>
+
+          <button id="submit-button" type="submit">Inloggen</button>
+        </form>
+
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+        <button id="mode-toggle" class="text-button" type="button">
+          Nog geen account? Account aanmaken
+        </button>
+      </section>
+
+      <section id="welcome-card" class="card" hidden>
+        <p class="eyebrow">Je bent ingelogd</p>
+        <h1 id="welcome-heading"></h1>
+        <p class="intro">Fijn dat je er bent.</p>
+        <button id="logout-button" class="secondary-button" type="button">
+          Uitloggen
+        </button>
+        <p id="welcome-status" class="status" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+  </body>
+</html>
