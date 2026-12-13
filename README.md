@@ -1,6 +1,6 @@
 # DemoDeployWebsite
 
-Een kleine Node.js-website met registratie, inloggen en uitloggen. Gebruikers en sessies worden in PostgreSQL bewaard.
+Een responsive Studio Noord-demo met een dashboard, projecten, planning, teamupdates en accountregistratie. De dashboardinhoud is mockdata; accounts en sessies worden in PostgreSQL bewaard.
 
 ## Lokaal starten
 
@@ -13,6 +13,8 @@ Een kleine Node.js-website met registratie, inloggen en uitloggen. Gebruikers en
 De lokale PostgreSQL-database en website starten samen via Docker Compose. De databasegegevens worden in een Docker-volume bewaard. Stop alles met `docker compose down`; verwijder ook het volume met `docker compose down -v` als je opnieuw wilt beginnen.
 
 De website is ook als progressive web app installeerbaar. Open hem in een ondersteunde browser op HTTP/HTTPS; op localhost werkt installatie en updates meteen. Via het browsermenu kun je de app installeren.
+
+De demo is gemaakt om mobiel te testen: gebruik het menu linksboven voor de zijbalk, de navigatiebalk onderaan voor snelle links, en probeer zoeken, projectfilters en de interactieve takenlijst.
 
 ### Zonder Docker
 

@@ -1,8 +1,9 @@
-const CACHE_NAME = "demo-deploy-pwa-v1";
+const CACHE_NAME = "studio-dashboard-pwa-v3";
 const APP_SHELL = [
   "/",
-  "/styles.css",
-  "/app.js",
+  "/styles.css?v=3",
+  "/app.js?v=3",
+  "/manifest.webmanifest",
   "/icons/icon.svg",
   "/icons/icon-192.png",
   "/icons/icon-512.png",

@@ -1,7 +1,7 @@
 {
-  "name": "Demo Deploy Website",
-  "short_name": "Demo",
-  "description": "Een website met registratie, inloggen en uitloggen.",
+  "name": "Studio Noord",
+  "short_name": "Studio",
+  "description": "Een interactief dashboard voor projecten, planning en teamupdates.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
@@ -30,8 +30,8 @@
   ],
   "shortcuts": [
     {
-      "name": "Inloggen",
-      "short_name": "Inloggen",
+      "name": "Overzicht",
+      "short_name": "Home",
       "url": "/"
     }
   ]
