@@ -12,6 +12,8 @@ Een kleine Node.js-website met registratie, inloggen en uitloggen. Gebruikers en
 
 De lokale PostgreSQL-database en website starten samen via Docker Compose. De databasegegevens worden in een Docker-volume bewaard. Stop alles met `docker compose down`; verwijder ook het volume met `docker compose down -v` als je opnieuw wilt beginnen.
 
+De website is ook als progressive web app installeerbaar. Open hem in een ondersteunde browser op HTTP/HTTPS; op localhost werkt installatie en updates meteen. Via het browsermenu kun je de app installeren.
+
 ### Zonder Docker
 
 1. Installeer Node.js 20 of hoger.

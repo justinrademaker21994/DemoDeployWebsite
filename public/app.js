@@ -119,3 +119,11 @@ loadCurrentUser().catch((error) => {
   authCard.hidden = false;
   showStatus(statusMessage, error.message);
 });
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js").catch((error) => {
+      console.error("Service worker registratie mislukt:", error);
+    });
+  });
+}
